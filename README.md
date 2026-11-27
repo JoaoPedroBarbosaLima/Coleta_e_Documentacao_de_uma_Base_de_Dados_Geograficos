@@ -4,7 +4,7 @@
 
 Este projeto tem como objetivo desenvolver uma base de dados geográfica do município de João Monlevade, localizado no estado de Minas Gerais, utilizando dados públicos disponibilizados pelo Instituto Brasileiro de Geografia e Estatística (IBGE), por meio do portal [IBGE – Downloads de Geociências](https://www.ibge.gov.br/geociencias/downloads-geociencias.html).
 
-A base foi construída a partir dos dados da **Base de Faces de Logradouros do Censo Demográfico 2022**, selecionando os arquivos correspondentes ao município de João Monlevade. Esses dados representam espacialmente as faces dos logradouros e possuem atributos relacionados à identificação dos setores censitários, quadras, faces e nomes dos logradouros. <Cite refs={["turn240745search2","turn240745search4"]}/>
+A base foi construída a partir dos dados da **Base de Faces de Logradouros do Censo Demográfico 2022**, selecionando os arquivos correspondentes ao município de João Monlevade. Esses dados representam espacialmente as faces dos logradouros e possuem atributos relacionados à identificação dos setores censitários, quadras, faces e nomes dos logradouros.
 
 O processamento e a organização dos dados foram realizados utilizando o QGIS, incluindo a seleção das informações municipais, a criação de uma camada de pontos derivados das faces de logradouros e a preparação das camadas para armazenamento em banco de dados espacial.
 
