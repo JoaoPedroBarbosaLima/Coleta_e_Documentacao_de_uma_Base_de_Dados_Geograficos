@@ -13,3 +13,6 @@ Posteriormente, os dados foram importados para o PostgreSQL com a extensão Post
 O projeto é composto por três tabelas espaciais: faces de logradouros, municípios e pontos de logradouros. A estrutura permite trabalhar com diferentes tipos de geometria e realizar análises espaciais relacionadas à organização territorial e à distribuição dos logradouros de João Monlevade.
 
 A iniciativa tem como finalidade aplicar os conceitos de coleta, tratamento, modelagem, armazenamento e documentação de dados geográficos, utilizando ferramentas de Sistemas de Informação Geográfica (SIG) e bancos de dados espaciais.
+
+### Integrantes
+João Pedro Barbosa Lima - 23.1.8117
