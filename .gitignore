@@ -1,0 +1,51 @@
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Sistemas operacionais
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editores e IDEs
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Dependências e pacotes
+node_modules/
+vendor/
+bower_components/
+
+# Builds e artefatos de compilação
+dist/
+build/
+out/
+target/
+*.class
+*.o
+*.so
+*.dll
+*.exe
+
+# Logs, caches e arquivos temporários
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.cache/
+.tmp/
+*.tmp
+*.bak
